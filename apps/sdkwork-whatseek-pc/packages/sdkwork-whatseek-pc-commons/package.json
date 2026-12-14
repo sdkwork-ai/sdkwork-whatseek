@@ -21,11 +21,13 @@
     "@sdkwork/whatseek-pc-core": "workspace:*",
     "@sdkwork/whatseek-service-core": "workspace:*",
     "clsx": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:"
   },
   "devDependencies": {
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

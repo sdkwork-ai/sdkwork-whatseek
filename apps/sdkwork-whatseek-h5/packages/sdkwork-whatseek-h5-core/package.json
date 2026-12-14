@@ -21,7 +21,6 @@
     "@sdkwork/whatseek-intent-core": "workspace:*",
     "@sdkwork/whatseek-route-core": "workspace:*",
     "i18next": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:",
     "zustand": "catalog:",
     "@sdkwork/whatseek-service-core": "workspace:*"
@@ -29,5 +28,8 @@
   "devDependencies": {
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

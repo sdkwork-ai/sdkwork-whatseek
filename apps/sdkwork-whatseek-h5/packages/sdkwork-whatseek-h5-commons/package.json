@@ -20,11 +20,13 @@
   "dependencies": {
     "@sdkwork/whatseek-h5-core": "workspace:*",
     "clsx": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:"
   },
   "devDependencies": {
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }
