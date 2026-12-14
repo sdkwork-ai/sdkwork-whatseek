@@ -1,0 +1,21 @@
+{
+  "environment": "demo",
+  "deploymentProfile": "standalone",
+  "profileId": "standalone.demo",
+  "runtimeTarget": "browser",
+  "browserOriginMode": "same-origin",
+  "sdkworkImApiBaseUrl": "",
+  "sdkworkImWebSocketBaseUrl": "",
+  "sdkworkImBootstrapAccessToken": "",
+  "sdkworkImBootstrapAuthToken": "",
+  "sdkworkAppstoreApiBaseUrl": "",
+  "sdkworkAppstoreBootstrapAccessToken": "",
+  "sdkworkAppstoreBootstrapAuthToken": "",
+  "appApiBaseUrl": "/",
+  "backendApiBaseUrl": "/",
+  "driveAppApiBaseUrl": "/",
+  "appbaseAppApiBaseUrl": "/",
+  "deployAppApiBaseUrl": "/",
+  "openApiBaseUrl": "/",
+  "sdkBaseUrl": "/"
+}

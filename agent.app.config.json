@@ -48,7 +48,8 @@
     "defaultPlatform": "H5",
     "defaultArchitecture": "universal",
     "supportedDeploymentProfiles": [
-      "standalone"
+      "standalone",
+      "cloud"
     ],
     "defaultDeploymentProfile": "standalone"
   },

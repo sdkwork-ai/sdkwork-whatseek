@@ -4,13 +4,18 @@
   "profileId": "standalone.production",
   "runtimeTarget": "browser",
   "browserOriginMode": "same-origin",
-  "appApiBaseUrl": "/",
-  "sdkBaseUrl": "/",
   "sdkworkImApiBaseUrl": "",
   "sdkworkImWebSocketBaseUrl": "",
   "sdkworkImBootstrapAccessToken": "",
   "sdkworkImBootstrapAuthToken": "",
   "sdkworkAppstoreApiBaseUrl": "",
   "sdkworkAppstoreBootstrapAccessToken": "",
-  "sdkworkAppstoreBootstrapAuthToken": ""
+  "sdkworkAppstoreBootstrapAuthToken": "",
+  "appApiBaseUrl": "/",
+  "backendApiBaseUrl": "/",
+  "driveAppApiBaseUrl": "/",
+  "appbaseAppApiBaseUrl": "/",
+  "deployAppApiBaseUrl": "/",
+  "openApiBaseUrl": "/",
+  "sdkBaseUrl": "/"
 }
