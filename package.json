@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "WhatSeek (问寻) — AI-native super application repository (chat-first H5).",
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.18.0"
   },
@@ -34,14 +34,5 @@
     "build:pc:staging": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment staging",
     "build:pc:prod": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment prod",
     "check:release-access-token:require-anchor": "node ../sdkwork-specs/tools/check-release-access-token-env.mjs --root . --require-anchor"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ],
-    "overrides": {
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   }
 }
